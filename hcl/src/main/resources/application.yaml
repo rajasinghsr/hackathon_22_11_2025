@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: hcl
+  datasource:
+    url: jdbc:mysql://gateway01.ap-southeast-1.prod.aws.tidbcloud.com/e_wallet
+    username: 2ArZ7qwdWFxs1A4.root
+    password: eFkCjGrvQUdv8ivo
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  batch:
+    initialize-schema: never
+
+server:
+  port: 8080
